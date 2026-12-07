@@ -1,6 +1,7 @@
-import { rewrite, next } from '@vercel/functions';
+import { rewrite, next } from '@vercel/functions/middleware';
 
 export const config = {
+  runtime: 'nodejs',
   matcher: ['/', '/robots.txt', '/sitemap.xml', '/llms.txt']
 };
 
