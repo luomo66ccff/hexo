@@ -2,7 +2,7 @@
 title: 航行日志 · Build Log
 description: 洛墨云上项目的构建与维护记录，记录博客、云服务和开发项目的更新。
 date: 2026-06-25 00:00:00
-updated: 2026-11-07 00:00:00
+updated: 2026-12-07 00:00:00
 type: build-log
 comments: false
 aside: false
@@ -19,6 +19,24 @@ top_img: false
 </section>
 
 <div class="timeline">
+
+<div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-date">2026-12-07</div>
+    <div class="timeline-content"><h3>AI 艺术策展长文上线、开屏源码入库与星港页面刷新</h3><p>发布 <a href="/posts/a34e2026.html">artifact.luomo.moe 34 件 AI 网页艺术策展手记</a>；将线上光标施工队（Swarm Rebuild t017）的开屏脚本与样式完整同步回 Git 主仓，恢复 Git 自动部署链路；清理已退役的 ATRI API 入口，并在 <a href="/projects/">项目档案馆</a>、<a href="/cloud/">云舰桥</a> 与 <a href="/status/">状态页</a> 接入 Luomo Artifact、Design Atlas、Amahane Hikari Live2D 等近期新星标。</p></div>
+</div>
+
+<div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-date">2026-11-08</div>
+    <div class="timeline-content"><h3>恢复 3× 整页搭建</h3><p>开屏和重播重新以 3× 搭建整页，随绘制进度自动向下滚动。评论等内容补载使页面变高时，搭建完成后会按实际高度对齐页尾。</p></div>
+</div>
+
+<div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-date">2026-11-08</div>
+    <div class="timeline-content"><h3>开屏搭建收束到当前屏幕</h3><p>光标只搭建打开时可见的区域，完成后在原位置进入可操作的页面，继续往下可以自由滚动。默认搭建速度调为 2×，让每一步更容易看清。</p></div>
+</div>
 
 <div class="timeline-item">
     <div class="timeline-dot"></div>

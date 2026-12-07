@@ -6,7 +6,7 @@
     return;
   }
 
-  var SERVICE_IDS = ['ops', 'file', 'api', 'atri', 'error', 'blog'];
+  var SERVICE_IDS = ['ops', 'file', 'api', 'artifact', 'error', 'blog'];
   var REASONS = ['http_ok', 'http_error', 'redirect_unconfirmed', 'access_limited', 'head_unsupported', 'challenge_unconfirmed', 'timeout', 'network_unconfirmed'];
   var context = null;
 

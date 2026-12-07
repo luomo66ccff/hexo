@@ -1,0 +1,18 @@
+/* Inline before page assets as well as bundled; JavaScript opts into the guard. */
+html.lm-swarm-pending body>:not(script):not(style):not(link):not(template):not(noscript){opacity:0!important;transition:none!important}
+html.lm-swarm-restoring body>:not(script):not(style):not(link):not(template):not(noscript){transition:none!important}
+#lm-swarm-boot{all:initial;position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#f3f0e9;color:#353535;font:500 12px/1.4 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;pointer-events:auto;contain:strict}
+#lm-swarm-boot .lm-sb-center{position:relative;display:grid;place-items:center;width:220px;height:190px}
+#lm-swarm-boot .lm-sb-mark{display:grid;place-items:center;width:60px;height:60px;border-radius:16px;background:#d7dade;color:#fff;font-size:30px;font-weight:700}
+#lm-swarm-boot .lm-sb-cursor{position:absolute;width:24px;height:28px;animation:lm-swarm-boot-orbit 2.8s ease-in-out infinite;filter:drop-shadow(0 1px 1.5px #0004)}
+#lm-swarm-boot .lm-sb-cursor.a{left:38px;top:28px;color:#f24e1e}
+#lm-swarm-boot .lm-sb-cursor.b{right:30px;top:65px;color:#a259ff;animation-delay:-.9s}
+#lm-swarm-boot .lm-sb-cursor.c{left:65px;bottom:20px;color:#1abcfe;animation-delay:-1.8s}
+#lm-swarm-boot .lm-sb-label{position:absolute;top:161px;left:0;width:100%;text-align:center;color:#777}
+#lm-swarm-boot .lm-sb-hud{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;box-sizing:border-box;max-width:calc(100vw - 16px);padding:6px 6px 6px 12px;border-radius:12px;background:rgba(30,30,30,.94);color:#cfcfcf;box-shadow:0 10px 30px #0004,inset 0 0 0 1px #ffffff12;white-space:nowrap}
+#lm-swarm-boot button{all:unset;box-sizing:border-box;padding:7px 10px;border-radius:8px;background:#0d99ff;color:#fff;cursor:pointer;font:500 12px/1.2 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+#lm-swarm-boot button:focus-visible{outline:2px solid #8fd0ff;outline-offset:3px}
+html[data-theme=dark] #lm-swarm-boot{background:#17191d;color:#ddd}
+@keyframes lm-swarm-boot-orbit{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(18px,-14px) rotate(11deg)}}
+@media(prefers-color-scheme:dark){html:not([data-theme=light]) #lm-swarm-boot{background:#17191d;color:#ddd}}
+@media(prefers-reduced-motion:reduce){#lm-swarm-boot .lm-sb-cursor{animation:none}}

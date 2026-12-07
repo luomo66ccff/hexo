@@ -199,9 +199,11 @@ lazyload:
   enable: true
 inject:
   head:
-    - <link rel="stylesheet" href="/css/luomo-theme.css?v=20261105-friend-guide">
+    - <link rel="stylesheet" href="/css/luomo-theme.css?v=20261207-artifact">
+    - <script src="/js/swarm-web.js?v=20261108-17" defer></script>
+    - <script src="/js/luomo-swarm.js?v=20261108-16" defer></script>
   bottom:
-    - <script src="/js/luomo-theme.js?v=20261105-friend-guide"></script>
+    - <script src="/js/luomo-theme.js?v=20261207-artifact"></script>
     - <script src="/js/luomo-navigation.js?v=20261011"></script>
     - <script src="/js/luomo-ui.js?v=20261019-voyage"></script>
     - <script src="/js/luomo-reading.js?v=20261019-voyage"></script>

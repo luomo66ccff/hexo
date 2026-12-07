@@ -37,6 +37,12 @@
   color: var(--lm-violet);
 }
 
+/* Preserve the label box and its spacing when the renderer captures it. */
+#aside-content .item-headline > i + span,
+#aside-content #card-info-btn > i + span {
+  display: inline-block;
+}
+
 /* ---------- Author card ---------- */
 #aside-content .card-info {
   position: relative;

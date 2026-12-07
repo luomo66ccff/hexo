@@ -38,7 +38,7 @@ test('six fixed HTTPS entrances are checked with HEAD, bounded time and manual r
   assert.equal(response.code, 200);
   assert.deepEqual(calls.map(call => call.url), [
     'https://ops.luomo.moe/', 'https://file.luomo.moe/', 'https://api.luomo.moe/',
-    'https://atri-api.luomo.moe/', 'https://error.luomo.moe/', 'https://blog.luomo.moe/'
+    'https://artifact.luomo.moe/', 'https://error.luomo.moe/', 'https://blog.luomo.moe/'
   ]);
   for (const { options } of calls) {
     assert.equal(options.method, 'HEAD');

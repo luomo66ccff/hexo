@@ -63,6 +63,7 @@
 
 /* ---------- Cover story ---------- */
 .lm-feature {
+  --lm-feature-radius: 24px;
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
@@ -70,7 +71,7 @@
   margin-bottom: 34px;
   overflow: hidden;
   border: 1px solid var(--lm-line);
-  border-radius: 24px;
+  border-radius: var(--lm-feature-radius);
   background: var(--lm-surface);
   box-shadow: var(--lm-shadow-2);
   isolation: isolate;
@@ -99,22 +100,27 @@
 /* Gallery mount: the whole picture sits on a blurred, enlarged copy of itself,
    so captions baked into post images are never cropped at any card height. */
 .lm-feature-cover {
+  --lm-cover-corner: calc(var(--lm-feature-radius) - 1px);
+  --lm-cover-radius: var(--lm-cover-corner) 0 0 var(--lm-cover-corner);
   position: relative;
   align-self: stretch;
   min-height: 300px;
   margin: 0;
   overflow: hidden;
+  border-radius: var(--lm-cover-radius);
   background: var(--lm-surface-2);
 }
 
-.lm-feature-cover::before {
+.lm-feature-cover-blur {
   position: absolute;
-  inset: -24px;
+  /* Bake the existing 24px bleed and 1.1× zoom into the layer's box. */
+  inset: calc(-26.4px - 5%);
   background: var(--lm-cover) center / cover no-repeat;
-  content: "";
-  filter: blur(22px) saturate(1.25);
+  filter: blur(24.2px) saturate(1.25);
   opacity: 0.75;
-  transform: scale(1.1);
+  /* Clip the enlarged layer back to the cover after blurring. */
+  clip-path: inset(calc(24px + 100% / 22) round var(--lm-cover-radius));
+  pointer-events: none;
 }
 
 .lm-feature-cover img {
@@ -123,7 +129,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  border-radius: 0;
+  border-radius: inherit;
   object-fit: contain;
   transform: scale(1);
   transition: transform 2.4s var(--lm-ease), filter 0.8s;
@@ -132,14 +138,14 @@
 .lm-feature:hover .lm-feature-cover img { transform: scale(1.04); }
 
 /* Lantern light leak across the picture, fading into the paper. */
-.lm-feature-cover::after {
+.lm-feature-cover-light {
   position: absolute;
   inset: 0;
   z-index: 2;
+  border-radius: inherit;
   background:
     radial-gradient(120% 80% at 0% 0%, rgba(232, 102, 91, 0.28), transparent 55%),
     linear-gradient(90deg, transparent 78%, var(--lm-surface) 100%);
-  content: "";
   pointer-events: none;
 }
 
@@ -481,9 +487,9 @@
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
   .lm-feature { grid-template-columns: 1fr; }
-  .lm-feature-cover { min-height: 0; aspect-ratio: 3 / 2; }
+  .lm-feature-cover { --lm-cover-radius: var(--lm-cover-corner) var(--lm-cover-corner) 0 0; min-height: 0; aspect-ratio: 3 / 2; }
   .lm-feature-cover img { object-fit: cover; }
-  .lm-feature-cover::after { background: radial-gradient(120% 80% at 0% 0%, rgba(232, 102, 91, 0.28), transparent 55%), linear-gradient(180deg, transparent 60%, var(--lm-surface) 100%); }
+  .lm-feature-cover-light { background: radial-gradient(120% 80% at 0% 0%, rgba(232, 102, 91, 0.28), transparent 55%), linear-gradient(180deg, transparent 60%, var(--lm-surface) 100%); }
   .lm-feature-body { padding: 26px 30px 30px; }
   .lm-feature-body::after { display: none; }
 }
@@ -493,7 +499,7 @@
   .lm-issue > span { padding: 0 9px; }
   .lm-issue b { font-size: 0.98rem; }
 
-  .lm-feature { margin-bottom: 26px; border-radius: 20px; }
+  .lm-feature { --lm-feature-radius: 20px; margin-bottom: 26px; }
   .lm-feature-body { gap: 10px; padding: 18px 20px 24px; }
 
   .lm-starmap-grid {

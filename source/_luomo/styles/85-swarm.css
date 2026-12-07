@@ -1,0 +1,21 @@
+/* Fixed helpers only. No live-page geometry, typography, overflow or transforms. */
+.lm-swarm-entry{margin-top:19px}.lm-swarm-entry[hidden]{display:none}
+.lm-swarm-entry button{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;padding:10px 17px;border:1px solid #ffffff8c;border-radius:12px;background:#100e286b;color:#fff;font:inherit;font-size:.85rem;cursor:pointer;backdrop-filter:blur(10px);box-shadow:0 6px 22px #0002;transition:background .2s}
+.lm-swarm-entry button:hover{background:#6656d8b3}.lm-swarm-entry button>span:first-child{font-size:1.35rem;line-height:1;color:#f8d69c}.lm-swarm-entry small{padding-left:6px;border-left:1px solid #fff6;color:#ffffffd9;font-size:.72rem}
+.lm-swarm-entry button:focus-visible{outline:3px solid var(--lm-sky);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.lm-swarm-entry button{transition:none!important}}
+
+/* Explicit Font Awesome glyphs keep their existing face and size in the capture. */
+.lm-feature-cta [data-lm-fa-glyph]::before,
+.lm-gate [data-lm-fa-glyph]::before,
+#card-info-btn [data-lm-fa-glyph]::before { content: none; }
+
+/* Text snapshots retain the foreground, while clipped backgrounds are drawn separately. */
+html:has(> head > style[data-swarm-capture-wake]) :is(
+  .lm-star-cat > b,
+  .article-sort-item.year,
+  :is(.error404 #error-wrap, .type-404) .error-content .error-info .error_title
+) {
+  background: none;
+  color: var(--lm-violet);
+}

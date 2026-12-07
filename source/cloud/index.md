@@ -26,7 +26,7 @@ top_img: false
     <h3 class="cloud-name">LuomoOps</h3>
     <span class="status-indicator status-unknown"><span class="status-dot"></span><span class="status-label">未检查</span></span>
   </div>
-  <p class="cloud-desc">服务器状态、服务监控与运维入口</p>
+  <p class="cloud-desc">监控空间站、四舱服务器遥测与实时行情皮肤</p>
   <div class="cloud-meta"><span class="cloud-url"><a href="https://ops.luomo.moe" target="_blank" rel="noopener">https://ops.luomo.moe</a></span></div>
   <div class="cloud-footer"><span class="check-time">最后检查：<time class="time-value">未检查</time></span></div>
 </div>
@@ -36,7 +36,7 @@ top_img: false
     <h3 class="cloud-name">LuomoFile Hub</h3>
     <span class="status-indicator status-unknown"><span class="status-dot"></span><span class="status-label">未检查</span></span>
   </div>
-  <p class="cloud-desc">私有文件上传、临时文件管理与对象存储服务</p>
+  <p class="cloud-desc">「文件星港」私有文件、相册与多后端对象存储中枢</p>
   <div class="cloud-meta"><span class="cloud-url"><a href="https://file.luomo.moe" target="_blank" rel="noopener">https://file.luomo.moe</a></span></div>
   <div class="cloud-footer"><span class="check-time">最后检查：<time class="time-value">未检查</time></span></div>
 </div>
@@ -46,18 +46,18 @@ top_img: false
     <h3 class="cloud-name">LuomoAPI Hub</h3>
     <span class="status-indicator status-unknown"><span class="status-dot"></span><span class="status-label">未检查</span></span>
   </div>
-  <p class="cloud-desc">API 聚合网关与统一接口管理</p>
+  <p class="cloud-desc">洛墨站「夜行线」API 换乘枢纽与受控网关</p>
   <div class="cloud-meta"><span class="cloud-url"><a href="https://api.luomo.moe" target="_blank" rel="noopener">https://api.luomo.moe</a></span></div>
   <div class="cloud-footer"><span class="check-time">最后检查：<time class="time-value">未检查</time></span></div>
 </div>
 
-<div class="cloud-card" data-group="AI" data-service-id="atri">
+<div class="cloud-card" data-group="Lab" data-service-id="artifact">
   <div class="cloud-card-header">
-    <h3 class="cloud-name">AstrBot / ATRI API</h3>
+    <h3 class="cloud-name">Luomo Artifact</h3>
     <span class="status-indicator status-unknown"><span class="status-dot"></span><span class="status-label">未检查</span></span>
   </div>
-  <p class="cloud-desc">AI 智能体后端与自动化接口服务</p>
-  <div class="cloud-meta"><span class="cloud-url"><a href="https://atri-api.luomo.moe" target="_blank" rel="noopener">https://atri-api.luomo.moe</a></span></div>
+  <p class="cloud-desc">六组共 34 件多模型 AI 独立网页数字艺术作品集</p>
+  <div class="cloud-meta"><span class="cloud-url"><a href="https://artifact.luomo.moe" target="_blank" rel="noopener">https://artifact.luomo.moe</a></span></div>
   <div class="cloud-footer"><span class="check-time">最后检查：<time class="time-value">未检查</time></span></div>
 </div>
 
